@@ -1,0 +1,71 @@
+# YoRHa Software brand kit
+
+Everything that makes a YoRHa Software project look like one: the logo, colours, type, README layout and installer layout. Use it for every new app so they all read and install the same way.
+
+## Logo
+
+| File | Use |
+|---|---|
+| `assets/logo.svg` | The "yorha SOFTWARE" wordmark (outlines traced from the original artwork) |
+| `assets/mark.svg` | The star-in-a-circle from the "o": small sizes, avatars, watermarks |
+
+Ink (`#1F1E1C`) on light backgrounds, paper (`#F2F1EC`) on dark ones. Don't recolour it, stretch it or add effects.
+
+## Colour
+
+| Token | Hex | Use |
+|---|---|---|
+| paper | `#F2F1EC` | Background |
+| paper-mid | `#E8E5DC` | Muted surfaces, table headers, watermark |
+| paper-warm | `#D6D3CA` | Disabled |
+| hairline | `#D9D6CC` | Thin rules and borders on paper |
+| ink | `#1F1E1C` | Text, hero, footer |
+| ink-deep | `#14140F` | Dark background, hero bottom, footer |
+| night-raised | `#2A2925` | Raised surfaces in dark mode |
+| mute | `#6E6D66` | Captions and secondary text (passes contrast on paper) |
+| steel | `#505050` | Secondary borders on dark |
+| gold | `#E0A23B` | Brand accent: rules, highlights. Not for text on paper |
+| gold-soft / tint / deep / mute | `#F8D090` / `#FAEBCD` / `#886000` / `#C9982C` | Highlight, warm callout, gold text on paper, badge border |
+| blue | `#3B4FD2` | AI, code, build |
+| blue-soft / tint / deep | `#A0B8F8` / `#E0E5FA` / `#202880` | Code syntax, info callout, hover |
+| coral | `#E2664C` | Errors and warnings. Not for text on paper |
+| coral-soft / tint / deep | `#F8A088` / `#F8D5C5` / `#B04028` | Soft highlight, warning callout, critical text |
+| moss / tint / deep | `#4F8A5B` / `#DCE9DC` / `#2F5E3A` | Success |
+
+## Type
+
+Only two typefaces, both under the SIL Open Font License (`fonts/`):
+
+- **Inter** for English. Labels are Inter SemiBold in capitals with wide letter spacing: `DESKTOP  ·  WEB  ·  MOBILE`.
+- **Vazirmatn** for Persian.
+
+## Generating artwork
+
+```sh
+python -m pip install fonttools uharfbuzz pillow
+python make.py out   # needs rsvg-convert (librsvg)
+```
+
+Add the new app to `APPS` in `make.py` (name, tagline, Persian tagline, platforms, icon). It writes, per app:
+
+- `banner-light.svg`, `banner-dark.svg`: README header (text is converted to outlines)
+- `badge-*.svg`: README badges
+- `profile/card-<app>-*.svg`: project cards for the profile page
+- `social-preview.png`: Settings → General → Social preview
+- `installer-sidebar.bmp`, `installer-header.bmp`: Windows (NSIS) installer
+- `installer-background.png`, `installer-background-dark.png`: macOS installer
+
+`readme_parts.py` holds the shared README blocks (header, download table, installation notice, contributors, footer), and `shared/github/` the community files (CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, issue forms, pull request and release templates).
+
+## Installer layout
+
+Every app installs into a **YoRHa Software** folder, so people find all our apps in one place:
+
+| | Windows | macOS | Linux |
+|---|---|---|---|
+| Installer | NSIS `.exe` (no administrator rights) | `.pkg` (`shared/macos-pkg.sh`) | `.deb` and AppImage |
+| Location | `C:\YoRHa Software\<App>` | `/Applications/YoRHa Software/<App>.app` | `/opt/yorha-software/<app>` |
+| Menu | Start → YoRHa Software | Launchpad | Applications |
+| File names | `<App>-Windows-Setup.exe` | `<App>-macOS.pkg` | `<App>-Linux-amd64.deb`, `<App>-Linux-x86_64.AppImage` |
+
+Installers are in English, with the pages Welcome → Folder → Install → Finish and publisher **YoRHa Software**. Releases include `SHA256SUMS.txt`. Builds aren't code-signed, so each README carries the shared installation notice explaining the Windows and macOS warnings.
