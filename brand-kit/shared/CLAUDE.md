@@ -50,6 +50,17 @@ Keep this order and these blocks (they come from `brand-kit/readme_parts.py`, so
 - Release notes: every version has its own file, `docs/releases/<tag>.md` (for example `docs/releases/v1.4.6.md`). Never reuse or overwrite another version's notes. The release workflow puts them inside the shared template (`.github/RELEASE_TEMPLATE.md`: download table and installation notice), and the **Release notes** workflow updates a published release whenever its file changes.
 - Versions follow semantic versioning: `x.y.Z` fixes, `x.Y.0` features, `X.0.0` big changes.
 
+### Design and skills
+- Skills: use the skill collection at https://github.com/ckorhonen/claude-skills. **`ui-design` is required**: copy `skills/ui-design` into this project's `.claude/skills/ui-design` (with its MIT `LICENSE`) before building any interface, and follow it for every screen, component, animation and layout in the app. Add any other skill from the collection that the project needs the same way (`.claude/skills/<name>`, license included) and list them under "This project".
+- Look and feel: follow the **Apple Human Interface Guidelines**. Aim for clarity, deference to content and depth, with native-feeling controls, an 8-point spacing grid, generous whitespace, rounded corners, translucent (blurred) materials, smooth motion that respects "reduce motion", full light and dark modes, and full accessibility (contrast, keyboard, screen readers).
+- Use the YoRHa Software palette above. In new apps, the interface also uses only Inter (English) and Vazirmatn (Persian). Existing apps keep the fonts they ship with.
+- App icon: make it in the same style as the YoRHa FM and RoozPod icons, a **macOS Big Sur–style app icon**:
+  - a rounded square ("squircle", about 22% corner radius) inside the standard margin of the icon grid;
+  - a soft diagonal gradient in one colour family, chosen so no other YoRHa Software app uses it (YoRHa FM is coral to orange, RoozPod is teal to navy);
+  - one simple, bold symbol of what the app does, in white or a light tint, with gentle depth (a soft shadow, a little glass or inner light);
+  - no words, and still readable at 16 px.
+- Keep the icon's source as a 1024 px SVG in the repo and export every size the platforms need (`.ico`, `.icns`, PNGs, tray or menu bar icons). Add the icon to `brand-kit/icons/` and `APPS` in `brand-kit/make.py` so the banners and the profile card use it.
+
 ### Persian text on GitHub
 - GitHub sets each paragraph's direction from its first letter, so a Persian line that starts with a Latin word, a number or Markdown markup shows left to right. Every Persian line in Markdown (README, release notes, any `.md`) starts with a RIGHT-TO-LEFT MARK (U+200F), after the Markdown markers (`## `, `- `, `> `, table cells). Persian sections also sit inside `<div dir="rtl">`.
 - Don't type the mark by hand: run `rtl.py` (in `brand-kit/`, and copied into each project) on the files you changed. CI runs `rtl.py --check` and fails if a Persian line is missing it.
