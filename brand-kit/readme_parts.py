@@ -1,4 +1,6 @@
-"""Shared README blocks for YoRHa Software projects, so every project page reads the same."""
+"""Shared README blocks for YoRHa Software projects, so every project page reads the same.
+
+Run rtl.py on the finished README so its Persian lines read right to left on GitHub."""
 
 
 def header(name, tagline, repo):
@@ -53,6 +55,7 @@ YoRHa Software apps are free and open source. We don't buy code-signing certific
 1. Run `{app_file}-Windows-Setup.exe`.
 2. If **"Windows protected your PC"** appears, click **More info**.
 3. Click **Run anyway**.
+4. When Windows asks **"Do you want to allow this app to make changes to your device?"**, click **Yes**. The installer needs administrator rights to put the app in `C:\\Program Files\\YoRHa Software`.
 
 ### macOS
 1. Open `{app_file}-macOS.pkg`.
@@ -74,7 +77,7 @@ def notice_fa(app_file, linux):
 
 برنامه‌های YoRHa Software رایگان و متن‌باز هستند. ما گواهی پولی امضای دیجیتال نمی‌خریم؛ برای همین بار اولی که فایل نصب را اجرا می‌کنید، سیستم‌عامل هشدار می‌دهد. این طبیعی است: همهٔ نسخه‌ها را GitHub Actions مستقیماً از همین مخزن می‌سازد.
 
-- **ویندوز:** اگر پیام «Windows protected your PC» آمد، روی **More info** و بعد **Run anyway** بزنید.
+- **ویندوز:** اگر پیام «Windows protected your PC» آمد، روی **More info** و بعد **Run anyway** بزنید. وقتی ویندوز برای دسترسی مدیر سؤال کرد، **Yes** را بزنید.
 - **مک:** اگر پیام داد که فایل نصب «cannot be opened»، روی **Done** بزنید. به **System Settings ← Privacy & Security** بروید، پایین صفحه کنار نام فایل روی **Open Anyway** بزنید و با رمز عبور تأیید کنید.
 {linux_fa}
 برای اطمینان از سالم بودن فایل، آن را با `SHA256SUMS.txt` همان نسخه مقایسه کنید.
