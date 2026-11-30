@@ -55,6 +55,8 @@ Add the new app to `APPS` in `make.py` (name, tagline, Persian tagline, platform
 - `installer-sidebar.bmp`, `installer-header.bmp`: Windows (NSIS) installer
 - `installer-background.png`, `installer-background-dark.png`: macOS installer
 
+`shared/CLAUDE.md` is the starting `CLAUDE.md` for a new project: copy it to the project's root, fill in its "This project" section and keep the YoRHa Software rules as they are.
+
 `readme_parts.py` holds the shared README blocks (header, download table, installation notice, contributors, footer), and `shared/github/` the community files (CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, issue forms, pull request and release templates).
 
 ## Installer layout
