@@ -233,6 +233,9 @@ APPS = {
     "roozpod": dict(name="RoozPod", kind="Desktop app  ·  Free", tagline="A Persian calendar for your menu bar and taskbar.",
                     tagline_fa="تقویم فارسی برای نوار منو و نوار وظیفه", platforms=["Windows", "macOS"],
                     icon=HERE / "icons" / "roozpod.png"),
+    "yorify": dict(name="Yorify", kind="Desktop app  ·  Free", tagline="A fast, beautiful player for your own music.",
+                   tagline_fa="پخش‌کنندهٔ سریع و زیبا برای موسیقی‌های خودتان", platforms=["Windows", "macOS", "Linux"],
+                   icon=HERE / "icons" / "yorify.png"),
 }
 
 if __name__ == "__main__":

@@ -34,6 +34,18 @@
       <p><a href="https://github.com/da3m0nz/RoozPod/releases/latest">Download</a> · <a href="https://github.com/da3m0nz/RoozPod">Source</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/da3m0nz/Yorify">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-yorify-dark.svg">
+          <img src=".github/brand/card-yorify-light.svg" alt="Yorify: a fast, beautiful player for your own music" width="100%">
+        </picture>
+      </a>
+      <p><a href="https://github.com/da3m0nz/Yorify/releases/latest">Download</a> · <a href="https://github.com/da3m0nz/Yorify">Source</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## What we do
@@ -59,6 +71,7 @@ Every app follows the same design: a warm paper background, ink text and a singl
 
 - ‏**[YoRHa FM](https://github.com/da3m0nz/YoRHa-FM):** رادیو برای وقت کدنویسی، برای ویندوز، مک و لینوکس
 - ‏**[روزپاد](https://github.com/da3m0nz/RoozPod):** تقویم فارسی برای نوار منوی مک و نوار وظیفهٔ ویندوز
+- ‏**[Yorify](https://github.com/da3m0nz/Yorify):** پخش‌کنندهٔ سریع و زیبا برای موسیقی‌های خودتان، برای ویندوز، مک و لینوکس
 
 ‏همهٔ برنامه‌های ما رایگان و متن‌باز (GPL-3.0) هستند و در پوشهٔ **YoRHa Software** نصب می‌شوند.
 
