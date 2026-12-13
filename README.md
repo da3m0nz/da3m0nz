@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/brand/header-dark.svg">
-    <img src=".github/brand/header-light.svg" alt="YoRHa Software: artificial intelligence and software, built with care" width="100%">
+    <img src=".github/brand/header-light.svg" alt="YoRHa Software: Desktop apps and tools for the web" width="100%">
   </picture>
 </p>
 
@@ -9,7 +9,7 @@
   <b>Da3m0nZ</b> · Designer and founder of <b>YoRHa Software</b>
 </p>
 
-**YoRHa Software** is a technology startup specializing in artificial intelligence and software development. We build desktop software for Windows, macOS and Linux, design and develop websites and web applications, and create mobile apps for Android and iOS.
+I design and build software at **YoRHa Software**. My projects include two ways to listen to music, a Persian calendar and a Chrome extension for reading and writing Persian. [فارسی](#فارسی)
 
 ## Projects
 
@@ -19,47 +19,53 @@
       <a href="https://github.com/da3m0nz/YoRHa-FM">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-yorha-fm-dark.svg">
-          <img src=".github/brand/card-yorha-fm-light.svg" alt="YoRHa FM: a radio for coding and vibe coding" width="100%">
+          <img src=".github/brand/card-yorha-fm-light.svg" alt="YoRHa FM · Radio, live TV and podcasts for Windows, macOS and Linux" width="100%">
         </picture>
       </a>
-      <p><a href="https://github.com/da3m0nz/YoRHa-FM/releases/latest">Download</a> · <a href="https://github.com/da3m0nz/YoRHa-FM">Source</a></p>
+      <p align="center"><a href="https://github.com/da3m0nz/YoRHa-FM">Project</a> · <a href="https://github.com/da3m0nz/YoRHa-FM#screenshots">Screenshots</a> · <a href="https://github.com/da3m0nz/YoRHa-FM/releases/latest">Download</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/da3m0nz/RoozPod">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-roozpod-dark.svg">
-          <img src=".github/brand/card-roozpod-light.svg" alt="RoozPod: a Persian calendar for your menu bar and taskbar" width="100%">
-        </picture>
-      </a>
-      <p><a href="https://github.com/da3m0nz/RoozPod/releases/latest">Download</a> · <a href="https://github.com/da3m0nz/RoozPod">Source</a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/da3m0nz/Yorify">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-yorify-dark.svg">
-          <img src=".github/brand/card-yorify-light.svg" alt="Yorify: a fast, beautiful player for your own music" width="100%">
+          <img src=".github/brand/card-yorify-light.svg" alt="Yorify · Local music player for Windows, macOS and Linux" width="100%">
         </picture>
       </a>
-      <p><a href="https://github.com/da3m0nz/Yorify/releases/latest">Download</a> · <a href="https://github.com/da3m0nz/Yorify">Source</a></p>
+      <p align="center"><a href="https://github.com/da3m0nz/Yorify">Project</a> · <a href="https://github.com/da3m0nz/Yorify#screenshots">Screenshots</a> · <a href="https://github.com/da3m0nz/Yorify/releases/latest">Download</a></p>
     </td>
-    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/da3m0nz/RoozPod">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-roozpod-dark.svg">
+          <img src=".github/brand/card-roozpod-light.svg" alt="RoozPod · Persian calendar for Windows and macOS" width="100%">
+        </picture>
+      </a>
+      <p align="center"><a href="https://github.com/da3m0nz/RoozPod">Project</a> · <a href="https://github.com/da3m0nz/RoozPod#screenshots">Screenshots</a> · <a href="https://github.com/da3m0nz/RoozPod/releases/latest">Download</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/da3m0nz/WebPod">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-webpod-dark.svg">
+          <img src=".github/brand/card-webpod-light.svg" alt="WebPod · Persian reading and translation for Chrome" width="100%">
+        </picture>
+      </a>
+      <p align="center"><a href="https://github.com/da3m0nz/WebPod">Project</a> · <a href="https://github.com/da3m0nz/WebPod#screenshots">Screenshots</a> · <a href="https://github.com/da3m0nz/WebPod#install">Install</a></p>
+    </td>
   </tr>
 </table>
 
-## What we do
+### Which app fits?
 
-| | |
-|---|---|
-| **Desktop** | Native apps for Windows, macOS and Linux, with one installer layout: everything we make lives in a **YoRHa Software** folder. |
-| **Web** | Websites and web applications. |
-| **Mobile** | Apps for Android and iOS. |
-| **AI** | Artificial intelligence built into everyday tools. |
+- **[YoRHa FM](https://github.com/da3m0nz/YoRHa-FM)** plays live stations, video and podcasts. Pick a mood, add your own stream or start a focus timer.
+- **[Yorify](https://github.com/da3m0nz/Yorify)** plays music from your own folders. Browse by album, edit tags and follow lyrics in time with a track.
+- **[RoozPod](https://github.com/da3m0nz/RoozPod)** puts the Persian date in your taskbar or menu bar. Convert dates, set recurring reminders and subscribe to calendars.
+- **[WebPod](https://github.com/da3m0nz/WebPod)** handles mixed Persian and English text in AI chats. Copy formatted text, translate a selection or annotate a screenshot.
 
-## How we build
+## About YoRHa Software
 
-Every app follows the same design: a warm paper background, ink text and a single gold accent, with Inter for English and Vazirmatn for Persian, in light and dark mode. Our apps are free and open source (GPL-3.0). Every release is built by GitHub Actions straight from its repository and comes with a `SHA256SUMS.txt` file.
+We work on desktop software, websites, web apps, mobile apps and AI tools. The three desktop projects above use GPL-3.0-or-later. Their GitHub releases include platform installers and SHA-256 checksums. WebPod uses AGPL-3.0-or-later and has its own [installation guide](https://github.com/da3m0nz/WebPod#install) and [privacy policy](https://github.com/da3m0nz/WebPod/blob/main/PRIVACY.md).
 
 ---
 
@@ -67,13 +73,14 @@ Every app follows the same design: a warm paper background, ink text and a singl
 
 ## ‏فارسی
 
-‏**YoRHa Software** یک استارتاپ فناوری در زمینهٔ هوش مصنوعی و توسعهٔ نرم‌افزار است. نرم‌افزار دسکتاپ برای ویندوز، مک و لینوکس می‌سازیم، وب‌سایت و اپلیکیشن وب طراحی و توسعه می‌دهیم و اپلیکیشن موبایل برای اندروید و iOS تولید می‌کنیم.
+‏من طراح و بنیان‌گذار **YoRHa Software** هستم. در کنار برنامه‌های دسکتاپ، روی وب‌سایت‌ها، برنامه‌های وب و موبایل و ابزارهای هوش مصنوعی کار می‌کنیم.
 
-- ‏**[YoRHa FM](https://github.com/da3m0nz/YoRHa-FM):** رادیو برای وقت کدنویسی، برای ویندوز، مک و لینوکس
-- ‏**[روزپاد](https://github.com/da3m0nz/RoozPod):** تقویم فارسی برای نوار منوی مک و نوار وظیفهٔ ویندوز
-- ‏**[Yorify](https://github.com/da3m0nz/Yorify):** پخش‌کنندهٔ سریع و زیبا برای موسیقی‌های خودتان، برای ویندوز، مک و لینوکس
+- ‏**[YoRHa FM](https://github.com/da3m0nz/YoRHa-FM)** برای شنیدن رادیو و پادکست و تماشای تلویزیون زنده در ویندوز، مک و لینوکس است.
+- ‏**[Yorify](https://github.com/da3m0nz/Yorify)** موسیقی‌های روی رایانه را در ویندوز، مک و لینوکس پخش می‌کند. می‌توانید مشخصات آهنگ‌ها را ویرایش کنید و متن ترانه را هم‌زمان ببینید.
+- ‏**[روزپاد](https://github.com/da3m0nz/RoozPod)** تاریخ شمسی را در نوار وظیفهٔ ویندوز یا نوار منوی مک نشان می‌دهد. تبدیل تاریخ، یادداشت و یادآور هم دارد.
+- ‏**[وب‌پاد](https://github.com/da3m0nz/WebPod)** افزونهٔ کروم برای راست‌چین کردن گفتگوها، تنظیم قلم فارسی، ترجمه و ثبت تصویر صفحه است.
 
-‏همهٔ برنامه‌های ما رایگان و متن‌باز (GPL-3.0) هستند و در پوشهٔ **YoRHa Software** نصب می‌شوند.
+‏برای دریافت برنامه‌های دسکتاپ، پیوند **Download** زیر کارت هر برنامه را باز کنید. راهنمای [نصب وب‌پاد از سورس](https://github.com/da3m0nz/WebPod#install) در مخزن افزونه است.
 
 </div>
 

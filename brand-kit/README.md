@@ -39,6 +39,10 @@ Only two typefaces, both under the SIL Open Font License (`fonts/`):
 - **Inter** for English. Labels are Inter SemiBold in capitals with wide letter spacing: `DESKTOP  ·  WEB  ·  MOBILE`.
 - **Vazirmatn** for Persian.
 
+## App icons
+
+Use the approved colour artwork for project cards and banners. Export each SVG as a square PNG in `icons/` with the matching app key. YoRHa FM uses `#FF602C`, Yorify `#1DB954`, RoozPod `#FFCA29` and WebPod `#70ACFF`. The shared ink glyph and cream face stay the same.
+
 ## Generating artwork
 
 ```sh
@@ -46,7 +50,7 @@ python -m pip install fonttools uharfbuzz pillow
 python make.py out   # needs rsvg-convert (librsvg)
 ```
 
-Add the new app to `APPS` in `make.py` (name, tagline, Persian tagline, platforms, icon). It writes, per app:
+Add the new app to `APPS` in `make.py` (name, tagline, Persian tagline, platforms, icon). Set `extension=True` for WebPod to generate the source installation badge and skip desktop installer art. The generator produces the following files as applicable.
 
 - `banner-light.svg`, `banner-dark.svg`: README header (text is converted to outlines)
 - `badge-*.svg`: README badges
@@ -61,7 +65,7 @@ Add the new app to `APPS` in `make.py` (name, tagline, Persian tagline, platform
 
 ## Installer layout
 
-Every app installs into a **YoRHa Software** folder, so people find all our apps in one place:
+Every desktop app installs into a **YoRHa Software** folder, so people find all our apps in one place:
 
 | | Windows | macOS | Linux |
 |---|---|---|---|

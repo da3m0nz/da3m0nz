@@ -131,7 +131,7 @@ def profile(theme):
     b = [dots(760, 30, 1260, 340, 22, c["line"]), mark(1050, 190, 380, c["ghost"])]
     lg, lw = logo(80, 92, 120, c["fg"])
     b.append(lg)
-    b.append(text("Artificial intelligence and software, built with care.", "Inter-400", 26, 82, 268, c["sub"]))
+    b.append(text("Desktop apps and tools for the web.", "Inter-400", 26, 82, 268, c["sub"]))
     b.append(f'<rect x="80" y="306" width="40" height="3" fill="{c["accent"]}"/>')
     b.append(text("DESKTOP  ·  WEB  ·  MOBILE  ·  AI", "Inter-600", 13, 136, 313, c["fg"], tracking=0.22))
     b.append(text("DESIGNED BY DA3M0NZ", "Inter-600", 13, W - 80, 313, c["mute"], "end", 0.22))
@@ -227,15 +227,18 @@ def pkg_background(app, out):
 
 
 APPS = {
-    "yorha-fm": dict(name="YoRHa FM", kind="Desktop app  ·  Free", tagline="A radio for coding and vibe coding.",
-                     tagline_fa="رادیو برای وقت کدنویسی", platforms=["Windows", "macOS", "Linux"],
+    "yorha-fm": dict(name="YoRHa FM", kind="Desktop app  ·  Free", tagline="Internet radio, live TV and podcasts.",
+                     tagline_fa="رادیو، تلویزیون زنده و پادکست", platforms=["Windows", "macOS", "Linux"],
                      icon=HERE / "icons" / "yorha-fm.png"),
-    "roozpod": dict(name="RoozPod", kind="Desktop app  ·  Free", tagline="A Persian calendar for your menu bar and taskbar.",
-                    tagline_fa="تقویم فارسی برای نوار منو و نوار وظیفه", platforms=["Windows", "macOS"],
+    "roozpod": dict(name="RoozPod", kind="Desktop app  ·  Free", tagline="A Persian calendar with notes and reminders.",
+                    tagline_fa="تقویم شمسی، یادداشت و یادآور", platforms=["Windows", "macOS"],
                     icon=HERE / "icons" / "roozpod.png"),
-    "yorify": dict(name="Yorify", kind="Desktop app  ·  Free", tagline="A fast, beautiful player for your own music.",
-                   tagline_fa="پخش‌کنندهٔ سریع و زیبا برای موسیقی‌های خودتان", platforms=["Windows", "macOS", "Linux"],
+    "yorify": dict(name="Yorify", kind="Desktop app  ·  Free", tagline="A music player for your local library.",
+                   tagline_fa="پخش و مدیریت موسیقی روی رایانه", platforms=["Windows", "macOS", "Linux"],
                    icon=HERE / "icons" / "yorify.png"),
+    "webpod": dict(name="WebPod", kind="Browser extension  ·  Free", tagline="Persian text, translation and screenshots.",
+                   tagline_fa="راست‌چین، ترجمه و ثبت تصویر در مرورگر", platforms=["Chrome 120+"],
+                   icon=HERE / "icons" / "webpod.png", extension=True),
 }
 
 if __name__ == "__main__":
@@ -248,10 +251,13 @@ if __name__ == "__main__":
         (d / "social.svg").write_text(social(app))
         render(d / "social.svg", d / "social-preview.png", 1280)
         (d / "social.svg").unlink()
-        nsis_sidebar(app, d)
-        nsis_header(app, d)
-        pkg_background(app, d)
-        (d / "badge-download.svg").write_text(chip("DOWNLOAD", "LATEST RELEASE", GOLD, INK))
+        if app.get("extension"):
+            (d / "badge-install.svg").write_text(chip("INSTALL", "FROM SOURCE", GOLD, INK))
+        else:
+            nsis_sidebar(app, d)
+            nsis_header(app, d)
+            pkg_background(app, d)
+            (d / "badge-download.svg").write_text(chip("DOWNLOAD", "LATEST RELEASE", GOLD, INK))
         (d / "badge-platforms.svg").write_text(chip("PLATFORMS", "  ·  ".join(app["platforms"]).upper()))
         (d / "badge-yorha.svg").write_text(chip("MADE BY", "YORHA SOFTWARE", BLUE, PAPER))
     p = out / "profile"
