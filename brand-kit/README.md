@@ -69,12 +69,12 @@ Every desktop app installs into a **YoRHa Software** folder, so people find all 
 
 | | Windows | macOS | Linux |
 |---|---|---|---|
-| Installer | NSIS `.exe` (asks for administrator rights) | `.pkg` (`shared/macos-pkg.sh`) | `.deb` and AppImage |
+| Installer | NSIS `.exe` (`shared/installer.nsi`, asks for administrator rights) | `.pkg` (`shared/macos-pkg.sh`) | `.deb` and AppImage |
 | Location | `C:\Program Files\YoRHa Software\<App>` (all users) | `/Applications/YoRHa Software/<App>.app` | `/opt/yorha-software/<app>` |
 | Menu | Start → YoRHa Software | Launchpad | Applications |
 | File names | `<App>-Windows-Setup.exe` | `<App>-macOS.pkg` | `<App>-Linux-amd64.deb`, `<App>-Linux-x86_64.AppImage` |
 
-Installers are in English, with the pages Welcome → Folder → Install → Finish and publisher **YoRHa Software**. On Windows they ask for administrator rights before copying anything and start the app afterwards as the signed-in user. Releases include `SHA256SUMS.txt`, and each version's notes live in their own file, `docs/releases/<tag>.md` (`shared/release_notes.sh` puts them in the release template). Builds aren't code-signed, so each README carries the shared installation notice explaining the Windows and macOS warnings.
+Installers are in English, with the pages Welcome → Folder → Install → Finish and publisher **YoRHa Software**. When updating, an open app is closed (after asking, on Windows) and the installed copy is removed with its own uninstaller first; settings stay. The Windows uninstaller looks the same (Welcome → what to remove → Uninstall → Finish) and deletes the person's data only if they choose to. Start from `shared/installer.nsi` (Windows) and `shared/macos-pkg.sh` (macOS). On Windows they ask for administrator rights before copying anything and start the app afterwards as the signed-in user. Releases include `SHA256SUMS.txt`, and each version's notes live in their own file, `docs/releases/<tag>.md` (`shared/release_notes.sh` puts them in the release template). Builds aren't code-signed, so each README carries the shared installation notice explaining the Windows and macOS warnings.
 
 ## Persian text on GitHub
 
