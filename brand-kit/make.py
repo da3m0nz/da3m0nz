@@ -227,27 +227,29 @@ def pkg_background(app, out):
 
 
 APPS = {
-    "yorha-fm": dict(name="YoRHa FM", kind="Desktop app  ·  Free", tagline="Internet radio, live TV and podcasts.",
-                     tagline_fa="رادیو، تلویزیون زنده و پادکست", platforms=["Windows", "macOS", "Linux"],
-                     icon=HERE / "icons" / "yorha-fm.png"),
+    # Desktop apps (Windows, macOS, Linux), in the order the profile page lists them
     "roozpod": dict(name="RoozPod", kind="Desktop app  ·  Free", tagline="A Persian calendar with notes and reminders.",
                     tagline_fa="تقویم شمسی، یادداشت و یادآور", platforms=["Windows", "macOS"],
                     icon=HERE / "icons" / "roozpod.png"),
+    "yorha-fm": dict(name="YoRHa FM", kind="Desktop app  ·  Free", tagline="Internet radio, live TV and podcasts.",
+                     tagline_fa="رادیو، تلویزیون زنده و پادکست", platforms=["Windows", "macOS", "Linux"],
+                     icon=HERE / "icons" / "yorha-fm.png"),
     "yorify": dict(name="Yorify", kind="Desktop app  ·  Free", tagline="A music player for your local library.",
                    tagline_fa="پخش و مدیریت موسیقی روی رایانه", platforms=["Windows", "macOS", "Linux"],
                    icon=HERE / "icons" / "yorify.png"),
     "catpod": dict(name="CatPod", kind="Desktop app  ·  Free", tagline="A tray cat that runs with your PC, and instant file search.",
                    tagline_fa="گربه‌ای در نوار وظیفه و جستجوی فوری فایل‌ها", platforms=["Windows"],
                    icon=HERE / "icons" / "catpod.png"),
-    "webpod": dict(name="WebPod", kind="Browser extension  ·  Free", tagline="Persian text, translation and screenshots.",
-                   tagline_fa="راست‌چین، ترجمه و ثبت تصویر در مرورگر", platforms=["Chrome 120+"],
-                   icon=HERE / "icons" / "webpod.png", extension=True),
     "podbox": dict(name="PodBox", kind="Desktop app  ·  Free", tagline="Notes, tasks, a Persian calendar and focus.",
                    tagline_fa="یادداشت، کار، تقویم شمسی و تمرکز", platforms=["Windows", "macOS", "Linux", "Android"],
                    icon=HERE / "icons" / "podbox.png"),
     "yorget": dict(name="Yorget", kind="Windows app  ·  Free", tagline="Installs your programs after a fresh Windows install.",
                    tagline_fa="نصب خودکار برنامه‌ها بعد از نصب ویندوز", platforms=["Windows"],
                    icon=HERE / "icons" / "yorget.png"),
+    # Browser extensions
+    "webpod": dict(name="WebPod", kind="Browser extension  ·  Free", tagline="Persian text, translation and screenshots.",
+                   tagline_fa="راست‌چین، ترجمه و ثبت تصویر در مرورگر", platforms=["Chrome 120+"],
+                   icon=HERE / "icons" / "webpod.png", extension=True),
 }
 
 if __name__ == "__main__":
