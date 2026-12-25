@@ -239,6 +239,9 @@ APPS = {
     "webpod": dict(name="WebPod", kind="Browser extension  ·  Free", tagline="Persian text, translation and screenshots.",
                    tagline_fa="راست‌چین، ترجمه و ثبت تصویر در مرورگر", platforms=["Chrome 120+"],
                    icon=HERE / "icons" / "webpod.png", extension=True),
+    "yorget": dict(name="Yorget", kind="Windows app  ·  Free", tagline="Installs your programs after a fresh Windows install.",
+                   tagline_fa="نصب خودکار برنامه‌ها بعد از نصب ویندوز", platforms=["Windows"],
+                   icon=HERE / "icons" / "yorget.png"),
 }
 
 if __name__ == "__main__":

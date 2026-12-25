@@ -9,7 +9,7 @@
   <b>Da3m0nZ</b> · Designer and founder of <b>YoRHa Software</b>
 </p>
 
-I design and build software at **YoRHa Software**. My projects include two ways to listen to music, a Persian calendar and a Chrome extension for reading and writing Persian. [فارسی](#فارسی)
+I design and build software at **YoRHa Software**. My projects include two ways to listen to music, a Persian calendar, a Chrome extension for reading and writing Persian and a tool that sets up a fresh Windows install. [فارسی](#فارسی)
 
 ## Projects
 
@@ -54,6 +54,18 @@ I design and build software at **YoRHa Software**. My projects include two ways 
       <p align="center"><a href="https://github.com/da3m0nz/WebPod">Project</a> · <a href="https://github.com/da3m0nz/WebPod#screenshots">Screenshots</a> · <a href="https://github.com/da3m0nz/WebPod#install">Install</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/da3m0nz/Yorget">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-yorget-dark.svg">
+          <img src=".github/brand/card-yorget-light.svg" alt="Yorget · Installs your programs after a fresh Windows install" width="100%">
+        </picture>
+      </a>
+      <p align="center"><a href="https://github.com/da3m0nz/Yorget">Project</a> · <a href="https://github.com/da3m0nz/Yorget#readme">Screenshots</a> · <a href="https://github.com/da3m0nz/Yorget/releases/latest">Download</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ### Which app fits?
@@ -62,10 +74,11 @@ I design and build software at **YoRHa Software**. My projects include two ways 
 - **[Yorify](https://github.com/da3m0nz/Yorify)** plays music from your own folders. Browse by album, edit tags and follow lyrics in time with a track.
 - **[RoozPod](https://github.com/da3m0nz/RoozPod)** puts the Persian date in your taskbar or menu bar. Convert dates, set recurring reminders and subscribe to calendars.
 - **[WebPod](https://github.com/da3m0nz/WebPod)** handles mixed Persian and English text in AI chats. Copy formatted text, translate a selection or annotate a screenshot.
+- **[Yorget](https://github.com/da3m0nz/Yorget)** installs your saved list of programs after a fresh Windows install: drivers, runtimes, browsers and more, plus the Persian Layout keyboard.
 
 ## About YoRHa Software
 
-We work on desktop software, websites, web apps, mobile apps and AI tools. The three desktop projects above use GPL-3.0-or-later. Their GitHub releases include platform installers and SHA-256 checksums. WebPod uses AGPL-3.0-or-later and has its own [installation guide](https://github.com/da3m0nz/WebPod#install) and [privacy policy](https://github.com/da3m0nz/WebPod/blob/main/PRIVACY.md).
+We work on desktop software, websites, web apps, mobile apps and AI tools. YoRHa FM, Yorify and RoozPod use GPL-3.0-or-later. Their GitHub releases include platform installers and SHA-256 checksums. Yorget uses the MIT license and ships as a portable folder that you keep on a USB drive. WebPod uses AGPL-3.0-or-later and has its own [installation guide](https://github.com/da3m0nz/WebPod#install) and [privacy policy](https://github.com/da3m0nz/WebPod/blob/main/PRIVACY.md).
 
 ---
 
@@ -79,6 +92,7 @@ We work on desktop software, websites, web apps, mobile apps and AI tools. The t
 - ‏**[Yorify](https://github.com/da3m0nz/Yorify)** موسیقی‌های روی رایانه را در ویندوز، مک و لینوکس پخش می‌کند. می‌توانید مشخصات آهنگ‌ها را ویرایش کنید و متن ترانه را هم‌زمان ببینید.
 - ‏**[روزپاد](https://github.com/da3m0nz/RoozPod)** تاریخ شمسی را در نوار وظیفهٔ ویندوز یا نوار منوی مک نشان می‌دهد. تبدیل تاریخ، یادداشت و یادآور هم دارد.
 - ‏**[وب‌پاد](https://github.com/da3m0nz/WebPod)** افزونهٔ کروم برای راست‌چین کردن گفتگوها، تنظیم قلم فارسی، ترجمه و ثبت تصویر صفحه است.
+- ‏**[یورگت](https://github.com/da3m0nz/Yorget)** بعد از نصب ویندوز، لیست برنامه‌های شما را خودکار نصب می‌کند: درایور، پیش‌نیازها، مرورگر و بقیه، به‌همراه کیبورد فارسی Persian Layout.
 
 ‏برای دریافت برنامه‌های دسکتاپ، پیوند **Download** زیر کارت هر برنامه را باز کنید. راهنمای [نصب وب‌پاد از سورس](https://github.com/da3m0nz/WebPod#install) در مخزن افزونه است.
 
