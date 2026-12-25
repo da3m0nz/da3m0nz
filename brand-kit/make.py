@@ -239,6 +239,9 @@ APPS = {
     "webpod": dict(name="WebPod", kind="Browser extension  ·  Free", tagline="Persian text, translation and screenshots.",
                    tagline_fa="راست‌چین، ترجمه و ثبت تصویر در مرورگر", platforms=["Chrome 120+"],
                    icon=HERE / "icons" / "webpod.png", extension=True),
+    "podbox": dict(name="PodBox", kind="Desktop app  ·  Free", tagline="Notes, tasks, a Persian calendar and focus.",
+                   tagline_fa="یادداشت، کار، تقویم شمسی و تمرکز", platforms=["Windows", "macOS", "Linux", "Android"],
+                   icon=HERE / "icons" / "podbox.png"),
 }
 
 if __name__ == "__main__":
