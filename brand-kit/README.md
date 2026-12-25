@@ -41,7 +41,7 @@ Only two typefaces, both under the SIL Open Font License (`fonts/`):
 
 ## App icons
 
-Use the approved colour artwork for project cards and banners. Export each SVG as a square PNG in `icons/` with the matching app key. YoRHa FM uses `#FF602C`, Yorify `#1DB954`, RoozPod `#FFCA29`, WebPod `#70ACFF` and PodBox `#113C3B` (deep teal, with a mint box). The shared ink glyph and cream face stay the same.
+Use the approved colour artwork for project cards and banners. Export each SVG as a square PNG in `icons/` with the matching app key. YoRHa FM uses `#FF602C`, Yorify `#1DB954`, RoozPod `#FFCA29`, WebPod `#70ACFF` PodBox `#113C3B` (deep teal, with a mint box) and Yorget `#AD91FF`. The shared ink glyph and cream face stay the same.
 
 ## Generating artwork
 

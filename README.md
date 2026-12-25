@@ -9,7 +9,7 @@
   <b>Da3m0nZ</b> · Designer and founder of <b>YoRHa Software</b>
 </p>
 
-I design and build software at **YoRHa Software**. My projects include two ways to listen to music, a Persian calendar, a Persian workspace for notes and tasks, and a Chrome extension for reading and writing Persian. [فارسی](#فارسی)
+I design and build software at **YoRHa Software**. My projects include two ways to listen to music, a Persian calendar, a Persian workspace for notes and tasks, a Chrome extension for reading and writing Persian and a tool that sets up a fresh Windows install. [فارسی](#فارسی)
 
 ## Projects
 
@@ -64,7 +64,15 @@ I design and build software at **YoRHa Software**. My projects include two ways 
       </a>
       <p align="center"><a href="https://github.com/da3m0nz/PodBox">Project</a> · <a href="https://github.com/da3m0nz/PodBox#features">Features</a> · <a href="https://github.com/da3m0nz/PodBox/releases/latest">Download</a></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/da3m0nz/Yorget">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-yorget-dark.svg">
+          <img src=".github/brand/card-yorget-light.svg" alt="Yorget · Installs your programs after a fresh Windows install" width="100%">
+        </picture>
+      </a>
+      <p align="center"><a href="https://github.com/da3m0nz/Yorget">Project</a> · <a href="https://github.com/da3m0nz/Yorget#readme">Screenshots</a> · <a href="https://github.com/da3m0nz/Yorget/releases/latest">Download</a></p>
+    </td>
   </tr>
 </table>
 
@@ -75,10 +83,11 @@ I design and build software at **YoRHa Software**. My projects include two ways 
 - **[RoozPod](https://github.com/da3m0nz/RoozPod)** puts the Persian date in your taskbar or menu bar. Convert dates, set recurring reminders and subscribe to calendars.
 - **[WebPod](https://github.com/da3m0nz/WebPod)** handles mixed Persian and English text in AI chats. Copy formatted text, translate a selection or annotate a screenshot.
 - **[PodBox](https://github.com/da3m0nz/PodBox)** keeps notes, tasks and a Persian calendar in one offline workspace, with a focus timer and an optional AI assistant.
+- **[Yorget](https://github.com/da3m0nz/Yorget)** installs your saved list of programs after a fresh Windows install: drivers, runtimes, browsers and more, plus the Persian Layout keyboard.
 
 ## About YoRHa Software
 
-We work on desktop software, websites, web apps, mobile apps and AI tools. YoRHa FM, Yorify and RoozPod use GPL-3.0-or-later; PodBox uses MIT, as the Box project it is based on does. Every desktop release on GitHub includes platform installers and SHA-256 checksums. WebPod uses AGPL-3.0-or-later and has its own [installation guide](https://github.com/da3m0nz/WebPod#install) and [privacy policy](https://github.com/da3m0nz/WebPod/blob/main/PRIVACY.md).
+We work on desktop software, websites, web apps, mobile apps and AI tools. YoRHa FM, Yorify and RoozPod use GPL-3.0-or-later; PodBox uses MIT, as the Box project it is based on does. The releases of YoRHa FM, Yorify, RoozPod and PodBox on GitHub include platform installers and SHA-256 checksums. Yorget also uses MIT and ships as a portable folder that you keep on a USB drive. WebPod uses AGPL-3.0-or-later and has its own [installation guide](https://github.com/da3m0nz/WebPod#install) and [privacy policy](https://github.com/da3m0nz/WebPod/blob/main/PRIVACY.md).
 
 ---
 
@@ -93,6 +102,7 @@ We work on desktop software, websites, web apps, mobile apps and AI tools. YoRHa
 - ‏**[روزپاد](https://github.com/da3m0nz/RoozPod)** تاریخ شمسی را در نوار وظیفهٔ ویندوز یا نوار منوی مک نشان می‌دهد. تبدیل تاریخ، یادداشت و یادآور هم دارد.
 - ‏**[وب‌پاد](https://github.com/da3m0nz/WebPod)** افزونهٔ کروم برای راست‌چین کردن گفتگوها، تنظیم قلم فارسی، ترجمه و ثبت تصویر صفحه است.
 - ‏**[پادباکس](https://github.com/da3m0nz/PodBox)** فضای کار فارسی برای یادداشت، مدیریت کارها، تقویم شمسی و تمرکز است. بدون اینترنت کار می‌کند و در ویندوز، مک، لینوکس و اندروید اجرا می‌شود.
+- ‏**[یورگت](https://github.com/da3m0nz/Yorget)** بعد از نصب ویندوز، لیست برنامه‌های شما را خودکار نصب می‌کند: درایور، پیش‌نیازها، مرورگر و بقیه، به‌همراه کیبورد فارسی Persian Layout.
 
 ‏برای دریافت برنامه‌های دسکتاپ، پیوند **Download** زیر کارت هر برنامه را باز کنید. راهنمای [نصب وب‌پاد از سورس](https://github.com/da3m0nz/WebPod#install) در مخزن افزونه است.
 
