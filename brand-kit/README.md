@@ -41,7 +41,25 @@ Only two typefaces, both under the SIL Open Font License (`fonts/`):
 
 ## App icons
 
-Use the approved colour artwork for project cards and banners. Export each SVG as a square PNG in `icons/` with the matching app key. YoRHa FM uses `#FF602C`, Yorify `#1DB954`, RoozPod `#FFCA29`, WebPod `#70ACFF`, PodBox `#113C3B` (deep teal, with a mint box), Yorget `#AD91FF` and CatPod `#B51F32`. The shared ink glyph and cream face stay the same.
+Every app icon follows one style, the YoRHa Software mascot: a flat rounded square (128-unit grid, corner radius 29) in the app's own colour, with the app's object drawn as one bold ink shape (`#1F1E1C`) that wears the YoRHa face from the logo (cream `#FFF9E9` eyes and smile). No gradients, no words.
+
+| App | Colour | Object |
+|---|---|---|
+| RoozPod | `#FFCA29` | sun |
+| YoRHa FM | `#FF602C` | radio |
+| Yorify | `#1DB954` | headphones |
+| CatPod | `#B51F32` | cat with a pulse line |
+| PodBox | `#FF85AD` | notebook |
+| Yorget | `#AD91FF` | open box |
+| WebPod (extension) | `#70ACFF` | puzzle piece |
+
+The SVG sources are in `icons/svg/`: `original/` (colour, used for app icons, cards and banners) and `minimal/` (the same drawing on paper `#DFDED8`, for places that need a quieter icon). `icons/svg/yorha-software-light.svg` and `-dark.svg` are the face mark on its own. Export each original as a 1024 px PNG in `icons/<app>.png`:
+
+```sh
+rsvg-convert -w 1024 -h 1024 icons/svg/original/<app>.svg -o icons/<app>.png
+```
+
+A new app gets a colour no other app uses and an object for what it does, drawn in the same way.
 
 ## Generating artwork
 
